@@ -1,0 +1,9 @@
+pandas==3.0.6
+scikit-learn==1.9.1
+scipy
+joblib
+fastapi==0.167.0
+uvicorn==0.56.0
+PyYAML==6.0.4
+dvc==3.67.1
+mlflow==3.18.1

@@ -1,0 +1,13 @@
+{
+  "wins_random": 1181.9065,
+  "wins_skill": 1247.6608,
+  "wins_match": 1541.2351,
+  "wins_oracle": 1612.4,
+  "wins_match_one_by_one": 1518.8881,
+  "gain_vs_random": 0.304,
+  "gain_vs_skill": 0.2353,
+  "log_loss_skill": 0.4163,
+  "log_loss_match": 0.4112,
+  "test_leads": 6841,
+  "train_leads": 18101
+}

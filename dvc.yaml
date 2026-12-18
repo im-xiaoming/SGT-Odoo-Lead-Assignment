@@ -1,0 +1,19 @@
+stages:
+  train:
+    cmd: python src/train.py ../lead_mlops/data/raw models/match.joblib metrics.json
+    deps:
+      - src/train.py
+      - src/matching.py
+      - ../lead_mlops/data/raw
+    params:
+      - slack
+      - batch
+      - settled_days
+      - test_from
+      - test_to
+      - C
+    outs:
+      - models/match.joblib
+    metrics:
+      - metrics.json:
+          cache: false

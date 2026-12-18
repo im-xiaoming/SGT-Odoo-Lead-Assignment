@@ -1,0 +1,41 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python src/train.py ../lead_mlops/data/raw models/match.joblib 
+      metrics.json
+    deps:
+    - path: ../lead_mlops/data/raw
+      hash: md5
+      md5: 744afd2b8394447095c9609dc240e990.dir
+      size: 33760951
+      nfiles: 23
+    - path: src/matching.py
+      hash: md5
+      md5: 81ffb9f5b7f1d1eb2ffca483d208beb9
+      size: 11329
+    - path: src/train.py
+      hash: md5
+      md5: 9e67dd7bfeb9fbdf9524d76402ae1b77
+      size: 2767
+    params:
+      params.yaml:
+        C:
+        - 0.03
+        - 0.1
+        - 0.3
+        - 1
+        - 3
+        batch: 300
+        settled_days: 180
+        slack: 1.2
+        test_from: '2025-01-01'
+        test_to: '2025-07-01'
+    outs:
+    - path: metrics.json
+      hash: md5
+      md5: ee013e86d6a171a9033d8f7410f88472
+      size: 315
+    - path: models/match.joblib
+      hash: md5
+      md5: 67914e8c742e8ece1fe90e9d29e018ee
+      size: 8550
